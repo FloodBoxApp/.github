@@ -6,15 +6,15 @@ FloodBox is being built as an everything app: one native home for practical tool
 
 ## Project
 
-- **Source code:** [FloodBox](https://github.com/starhollow2008/FloodBox)
-- **Releases:** [Stable and Nightly downloads](https://github.com/starhollow2008/FloodBox/releases)
+- **Source code:** [FloodBox](https://github.com/FloodBoxApp/FloodBox)
+- **Releases:** [Stable and Nightly downloads](https://github.com/FloodBoxApp/FloodBox/releases)
 - **Models and AI assets:** [FloodBox on Hugging Face](https://huggingface.co/FloodBox)
 
 ## Development
 
 FloodBox is under active development. Nightly builds are experimental; use Stable releases when you want the more conservative update channel.
 
-Issues and feature requests belong in the [main repository](https://github.com/starhollow2008/FloodBox/issues).
+Issues and feature requests belong in the [main repository](https://github.com/FloodBoxApp/FloodBox/issues).
 
 ---
 
